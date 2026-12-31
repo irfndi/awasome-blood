@@ -482,10 +482,7 @@ Blood is early pre-alpha and changes often (the current release is v0.0.28; bloo
 - [Blood Watch](https://blood-watch.kit-langton.workers.dev/) — Public tracker of Blood code on GitHub: repos, lines of Blood, and star counts.
 - [Made with Blood](https://madewithblood.com/) — Community directory of projects built with Blood.
 - [useblood.dev projects](https://useblood.dev/projects/) — Directory of Blood programming language projects.
-- [Made with Blood](https://madewithblood.com/) — Community directory of projects built with Blood.
 - [Built with Blood](https://buildwithblood.com/) — Independent directory of 100+ projects in the Blood language.
-- [useblood.dev projects](https://useblood.dev/projects/) — Directory of Blood programming language projects.
-- [Blood Watch](https://blood-watch.kit-langton.workers.dev/) — Public tracker of Blood code on GitHub: repos, lines of Blood, and star counts.
 
 ## Articles & Coverage
 
