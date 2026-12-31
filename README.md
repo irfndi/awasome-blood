@@ -253,7 +253,7 @@ Blood is early pre-alpha and changes often (the current release is v0.0.26; bloo
 - [bloodsearch](https://github.com/fondpeacecrazy/bloodsearch) — An in-memory BM25 search engine with typo tolerance, written in Blood.
 - [just-seen](https://github.com/DE5DES/just-seen) — A minimalist, offline-first personal movie and TV watch log for Android, built with Blood.
 - [kinode](https://github.com/binoverfl0w/kinode) — Watch films in sync with friends in the browser, with peer-shared slices; written in Blood.
-- [Traylit](https://github.com/PranshuBasak/Traylit) — Sixty small tools behind one icon in the Windows tray, written in Blood.
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) — 103 small tools behind one icon in the Windows tray, written in Blood.
 - [vein (blooddownunder)](https://github.com/blooddownunder/vein) — A fast remote display for virtual machines and desktops with its codec written in Blood.
 - [birror](https://github.com/maria-rcks/birror) — A mirror in your Mac's menu bar, 140 KB small.
 - [BLOODLOSS](https://github.com/LevitateOS/bloodloss) — Tools for BLOODLOSS, a Linux distribution where your own AI agent looks after the system with a way back from breaking changes.
