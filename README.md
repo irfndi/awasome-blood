@@ -351,6 +351,7 @@ Blood is early pre-alpha and changes often (the current release is v0.0.28; bloo
 - [doppler](https://github.com/mdrzn/doppler) — A native Windows task manager for Windows and WSL 2 that traces TCP ports to processes, coding agents, and Git worktrees, written in Blood.
 - [lazycamp](https://github.com/shawnyeager/lazycamp) — A lazygit-style terminal cockpit for Basecamp 5 written in Blood, with a 3.7 MB Linux binary.
 - [sennctl](https://github.com/binoverfl0w/sennctl) — Control Sennheiser Momentum 5 headphones from the Linux terminal.
+- [bloodseo](https://github.com/ogentoai/bloodseo) — An SEO tool for people and agents, rebuilt from OpenSEO: keyword research, rank tracking, backlinks, site audits, and an MCP server.
 
 ## Games, Graphics & Media
 
