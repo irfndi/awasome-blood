@@ -432,6 +432,7 @@ Blood is early pre-alpha and changes often (the current release is v0.0.30; bloo
 - [iceblood](https://github.com/nicosuave/iceblood) — An Iceberg-native OLAP engine compatible with the DuckDB SQL dialect, written in Blood.
 - [vein (ferdiunal)](https://github.com/ferdiunal/vein) — Written in Blood, flows like a vein.
 - [venule](https://github.com/samar-58/venule) — Write one app in Blood and run it on iPhone and Android.
+- [Blood SEO](https://github.com/ogentoai/bloodseo) — An SEO tool for people and agents, rebuilt from OpenSEO in Blood: keyword research, rank tracking, backlinks, site audits, AI visibility, a browser interface, and an MCP server.
 - [bloodstone](https://github.com/TPAteeq/bloodstone) — Your Obsidian vault in a small native Mac app, written in Blood; a Mac port of Bloodsidian.
 - [bloodstream (screen sharing)](https://github.com/fayazara/bloodstream) — See and control your Mac from any browser on your home network.
 - [skybleed](https://github.com/ribelo/skybleed) — A pure-Blood CLI and MCP desktop reflex runner.
@@ -706,7 +707,7 @@ Blood is early pre-alpha and changes often (the current release is v0.0.30; bloo
 - [stallwatch](https://github.com/tedin7/stallwatch) — Progress-aware Linux process supervisor, stall detector, and pre-kill forensic autopsy CLI for AI coding agents and CI (written in Blood)
 - [tinyflow](https://github.com/jeraldpascual/tinyflow) — Offline push-to-talk dictation for Windows 11, powered by TinyASR and fresh Blood.
 - [tracekit](https://github.com/lawrence1719/tracekit) — Offline CLI that turns a noisy application log into a one-screen summary: severities, error window, top messages, HTTP codes. Written in Blood.
-- [Traylit](https://github.com/PranshuBasak/BloodTray) — Sixty small tools behind one icon in the Windows tray, written in Blood.
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) — 103 small tools behind one icon in the Windows tray, written in Blood.
 - [twintrail](https://github.com/majkey25/twintrail) — Compare a folder with its backup, find the first changed byte and copy only missing files. Native Blood comparison engine, Windows desktop app and CLI.
 - [vampi](https://github.com/nearbycoder/vampi) — Malleable software you drive with agents, written in Blood.
 - [vapor](https://github.com/gcole14/vapor) — An open source and cross-platform game library client.
