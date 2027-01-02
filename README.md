@@ -579,6 +579,7 @@ Blood is early pre-alpha and changes often (the current release is v0.0.30; bloo
 - [flipbook](https://github.com/rashedint32/flipbook) — Why is this line like this? Watch a file change through its git history, in the terminal or Neovim. Written in Blood.
 - [glitched-blood](https://github.com/bigx333/glitched-blood) — Glitched Nova, a Mac app and daemon for running coding agents side by side, ported from Go to Blood.
 - [hemopod](https://github.com/shivamnarkar47/hemopod) — See your Docker containers and start or stop the engine without Docker Desktop's window. A native Windows app written in Blood.
+- [BTK](https://github.com/irfndi/btk) — Blood Token Killer: a single `btk` binary that shapes exec output, runs a prompt-cache-safe local proxy, keeps a harness-agnostic memory and context store, and wires itself into coding-agent harnesses through adapters, failing open.
 - [hemostat](https://github.com/MO22BARY/hemostat) — Record API traffic, replay it on the next build, and shrink a failure to the requests that cause it.
 - [jugular](https://github.com/dibas-np/jugular) — A fast window switcher for macOS with Dock previews, written in Blood.
 - [marklight](https://github.com/guilhermefaga/marklight) — A lightweight Markdown notepad for Linux on Wayland, written in Blood.
